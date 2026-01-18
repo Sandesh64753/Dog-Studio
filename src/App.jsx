@@ -8,13 +8,13 @@ function App() {
       <main>
 
         <div className="images">
-          <img id='tomorrowland' src="public/tommorowland.png" alt="" />
-          <img id='navy-pier' src="public/navy-pier.png" alt="" />
-          <img id='msi-chicago' src="public/msi-chicago.png" alt="" />
-          <img id='phone' src="public/phone.png" alt="" />
-          <img id='kikk' src="public/kikk.png" alt="" />
-          <img id='kennedy' src="public/kennedy.png" alt="" />
-          <img id='opera' src="public/opera.png" alt="" />
+          <img id='tomorrowland' src="/tommorowland.png" alt="" />
+          <img id='navy-pier' src="/navy-pier.png" alt="" />
+          <img id='msi-chicago' src="/msi-chicago.png" alt="" />
+          <img id='phone' src="/phone.png" alt="" />
+          <img id='kikk' src="/kikk.png" alt="" />
+          <img id='kennedy' src="/kennedy.png" alt="" />
+          <img id='opera' src="/opera.png" alt="" />
         </div>
 
         <Canvas
