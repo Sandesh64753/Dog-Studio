@@ -11,7 +11,7 @@ const Dog = () => {
     gsap.registerPlugin(useGSAP())
     gsap.registerPlugin(ScrollTrigger)
 
-    const model = useGLTF("public/models/dog.drc.glb")
+    const model = useGLTF("/models/dog.drc.glb")
 
     useThree(({ camera, scene, gl }) => {
         camera.position.z = 0.55
@@ -25,13 +25,13 @@ const Dog = () => {
         actions["Take 001"].play()
     }, [actions])
 
-    const [normalMap] = (useTexture(["public/dog_normals.jpg"])).map(texture => {
+    const [normalMap] = (useTexture(["/dog_normals.jpg"])).map(texture => {
         texture.flipY = false
         texture.colorSpace = THREE.SRGBColorSpace
         return texture
     })
 
-    const [branchMap, branchNormalMap] = (useTexture(['public/branches_diffuse.jpeg', 'public/dog_normals.jpg'])).map(texture => {
+    const [branchMap, branchNormalMap] = (useTexture(['/branches_diffuse.jpeg', '/dog_normals.jpg'])).map(texture => {
         texture.colorSpace = THREE.SRGBColorSpace
         return texture
     })
@@ -40,16 +40,16 @@ const Dog = () => {
     const [
         mat1, mat2, mat3, mat4, mat5, mat6, mat7, mat8, mat9, mat10, mat11, mat12, mat13, mat14, mat15, mat16, mat17, mat18, mat19, mat20
     ] = (useTexture([
-        "public/matcap/mat-1.png", "public/matcap/mat-2.png", "public/matcap/mat-3.png", "public/matcap/mat-4.png", "public/matcap/mat-5.png", "public/matcap/mat-6.png", "public/matcap/mat-7.png", "public/matcap/mat-8.png", "public/matcap/mat-9.png", "public/matcap/mat-10.png", "public/matcap/mat-11.png",
-        "public/matcap/mat-12.png",
-        "public/matcap/mat-13.png",
-        "public/matcap/mat-14.png",
-        "public/matcap/mat-15.png",
-        "public/matcap/mat-16.png",
-        "public/matcap/mat-17.png",
-        "public/matcap/mat-18.png",
-        "public/matcap/mat-19.png",
-        "public/matcap/mat-20.png",
+        "/matcap/mat-1.png", "/matcap/mat-2.png", "/matcap/mat-3.png", "/matcap/mat-4.png", "/matcap/mat-5.png", "/matcap/mat-6.png", "/matcap/mat-7.png", "/matcap/mat-8.png", "/matcap/mat-9.png", "/matcap/mat-10.png", "/matcap/mat-11.png",
+        "/matcap/mat-12.png",
+        "/matcap/mat-13.png",
+        "/matcap/mat-14.png",
+        "/matcap/mat-15.png",
+        "/matcap/mat-16.png",
+        "/matcap/mat-17.png",
+        "/matcap/mat-18.png",
+        "/matcap/mat-19.png",
+        "/matcap/mat-20.png",
     ])).map(texture => {
         texture.colorSpace = THREE.SRGBColorSpace
         return texture
